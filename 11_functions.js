@@ -20,6 +20,7 @@ function printSum(num1, num2) {
 // printSum(2, 3);
 
 // const sumResult = printSum(2, 4);// if we print the result it is undefined, because function return nothing.
+
 // printSum(2 , "a")// output 2a problem solve using conditions
 
 //-------function return value--------
