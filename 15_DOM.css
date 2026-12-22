@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+#heading {
+    color: black;
+}
+
+#container {
+    padding: 15px;
+    border: 1px solid gray;
+    margin-bottom: 20px;
+}
+
+input, button, img, a {
+    display: block;
+    margin: 15px 0;
+}
+
+input, button {
+    padding: 10px;
+}
+
+/* Classes for practising classList */
+
+.active {
+    background-color: green;
+    color: white;
+}
+
+.inactive {
+    background-color: gray;
+    color: white;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.highlight {
+    background-color: yellow;
+}
