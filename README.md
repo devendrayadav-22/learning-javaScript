@@ -64,6 +64,7 @@ This repository documents my JavaScript learning journey, from fundamental conce
 | `29_call_bind.js`, `30_bind.*` | Call and bind |
 | `31_descripter.js` | Property descriptors |
 | `32_lexical_and_closure.html` | Lexical scoping and closures |
+| [`practice/`](./practice/) | Small hands-on practice projects |
 
 ## 💻 Mini Project: GitHub Profile Finder
 
@@ -71,6 +72,12 @@ A practice project focused on finding a GitHub profile using a username and appl
 
 - [HTML file](./24_index.html)
 - [JavaScript file](./24_script.js)
+
+## 🧩 Practice Projects
+
+The [practice folder](./practice/) contains small projects I built while learning JavaScript. These projects help me apply the concepts I study and improve my practical coding and problem-solving skills.
+
+[Explore Practice Projects](./practice/)
 
 ## 🛠️ Technologies and Tools
 
