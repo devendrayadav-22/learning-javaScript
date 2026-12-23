@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(54, 44, 44);">
+    <h1>hello</h1>
+    <button id="orange">Orange</button>
+    <button id="green">Green</button>
+    <script>
+    // --------------lexical scoping-------
+//Childer can access properties of parent but not parent can access child properties and not share between siblings.
+        function init(){
+            let name = "Mozilla";
+            function displayName(){
+                let secret = "my123";
+                console.log(name);
+            }
+            function displayNameAgain(){
+                console.log(name)
+                // console.log(secret);
+            }
+            displayName();
+        }
+        init()
+
+        //----------closure------------
+        function makeFunc(){
+            const name = "Mozilla";
+            function displayName(){
+                console.log(name);
+            }
+            return displayName;  // Not only the functions execution context move, here all lexical scoping move means all properties of parent related to it
+        }
+        const myFunc = makeFunc();
+        myFunc();
+    </script>
+    <script>
+        // document.getElementById("orange").addEventListener("click", function(){
+        //     console.log("orange");
+        //     document.body.style.backgroundColor = 'orange';
+        // })
+        // document.getElementById("green").addEventListener("click", function(){
+        //     console.log("green");
+        //     document.body.style.backgroundColor = 'green';
+        // })
+
+        // if we have 100 buttons then---
+        function clickHandler(color){
+            // document.body.style.backgroundColor = `${color}`  //not working
+
+            return function(){
+                document.body.style.backgroundColor = `${color}`;
+            }
+        }
+        document.getElementById("orange").onclick = clickHandler("orange")
+        document.getElementById("green").onclick = clickHandler("green")
+    </script>
+</body>
+</html>
