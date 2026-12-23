@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <h1>BMI Calculator</h1>
+
+      <form>
+        <div class="gender">
+          <h3>Gender</h3>
+
+          <input type="radio" id="male" name="gender" value="male" required />
+          <label for="male">Male</label>
+
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Female</label>
+
+          <input type="radio" id="other" name="gender" value="other" />
+          <label for="other">Other</label>
+        </div>
+
+        <div class="age">
+          <label for="age">Age(20+)</label>
+          <input type="number" id="age" min="20" placeholder="Age above 20" required />
+        </div>
+
+        <div class="height">
+          <span>
+            <label for="height-val">Height</label>
+            <input
+              type="number"
+              id="height-val"
+              min="0.01"
+              step="any"
+              placeholder="Height"
+              required
+            />
+          </span>
+          <span>
+            <label for="unit">Unit</label>
+            <select name="unit" id="unit">
+              <option value="cm">cm</option>
+              <option value="meter">meter</option>
+            </select>
+          </span>
+        </div>
+        <div class="weight">
+          <label for="weight">Weight(kg)</label>
+          <input type="number" id="weight" min="0.01" step="any" placeholder="Weight" required/>
+        </div>
+
+        <button type="submit" id="calculate">Calculate BMI</button>
+      </form>
+
+      <div class="result">
+        <h2>Your BMI</h2>
+        <p id="bmi-value">value of BMI</p>
+
+        <p id="bmi-category">You BMI category will appear here</p>
+      </div>
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

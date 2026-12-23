@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    position: relative;
+    min-height: 100vh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: 3px solid white;
+}
+body::before{
+    content: "";
+    position:fixed;
+    inset: 0;
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.yGoA-t1NxS2cNBudr8PBvAAAAA?r=0&pid=Api&h=220&P=0);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+}
+.main-container{
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+
+       background-color: rgba(255, 255, 255, 0.12);
+       backdrop-filter: blur(10px);
+       border: 1px solid rgba(255, 255, 255, 0.3);
+       border-radius: 16px;
+           box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+h1{
+    font-size: 46px;
+    text-align: center;
+}
+h2{
+    font-size: 36px;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+form, h3{
+    font-size: 23px;
+    font-weight: 500;
+}
+.gender{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+
+}
+.gender h3{
+    width: 100%;
+}
+input[type="radio"]{
+    width: auto;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+.gender label{
+    cursor: pointer;
+}
+
+.age, .weight{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input[type="number"], select{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+ outline: none;
+}
+input::placeholder {
+    color: #cccccc;
+}
+input[type="number"]:focus, select:focus {
+    border-color: #38bdf8;
+}
+select option {
+    background-color: #1e293b;
+    color: white;
+}
+.height {
+    display: flex;
+    gap: 12px;
+}
+.height span {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+.height span:first-child {
+    flex: 2;
+}
+
+.height span:last-child {
+    flex: 1;
+}
+#calculate{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#calculate:hover{
+    transform: scale(0.98);
+}
+.result{
+    padding: 20px;
+    text-align: center;
+    background-color:  rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+#bmi-value{
+    font-size: 32px;
+    font-weight:bold;
+}
+#bmi-category{
+    font-size: 18px;
+}
+@media(max-width: 480px){
+    .main-container{
+        padding: 10px;
+    }
+    h1{
+        font-size: 38px;
+    }
+    h2{
+        font-size: 28px;
+    }
+}
