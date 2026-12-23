@@ -1,0 +1,33 @@
+<!-- //github provide a api - api.github.com/users/username
+//Random user generate website for api
+//JSON Formater used for change the formate of api for better understanding -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    Github provide a api - api.github.com/users/username <hr>
+    Random user generate website for api <hr>
+    JSON Formater used for change the formate of api for better understanding
+
+    <script>
+        const requestUrl = "https://api.github.com/users/devendrayadav-22"
+        const xhr = new XMLHttpRequest();
+        xhr.open('GET', requestUrl);
+        xhr.onreadystatechange = function(){
+            console.log(xhr.readyState);
+            if(xhr.readyState === 4){
+                // data string me ata he api se so we have to convert it into JSON formate then type of this.response is object.
+                const data = JSON.parse(this.responseText);
+                console.log(data.followers)
+            }
+        }    //for continuosly tracking state change
+        
+        xhr.send();
+    </script>
+</body>
+</html>
