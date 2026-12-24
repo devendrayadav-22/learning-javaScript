@@ -150,6 +150,21 @@ select option {
 #bmi-category{
     font-size: 18px;
 }
+.underweight {
+    color: #3b82f6;
+}
+
+.normal {
+    color: #22c55e;
+}
+
+.overweight {
+    color: #f59e0b;
+}
+
+.obesity {
+    color: #ef4444;
+}
 @media(max-width: 480px){
     .main-container{
         padding: 10px;

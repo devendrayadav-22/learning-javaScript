@@ -22,6 +22,7 @@ form.addEventListener("submit", (e) => {
   const weightValue = Number(weight.value);
 
   // console.log(Number.isFinite(ageVlaue));
+  //check the input is valid number or not
   if (
     Number.isFinite(ageValue) &&
     ageValue >= 20 &&
@@ -35,37 +36,42 @@ form.addEventListener("submit", (e) => {
     console.log("Invalid inputs");
   }
 
+  //---Convert height cm into meter
   let heightInMeter;
   if (unitValue === "cm") {
     heightInMeter = heightValue / 100;
-  }
-  else {
+  } else {
     heightInMeter = heightValue;
   }
   console.log(`${heightInMeter} in meter`);
 
+  //-----calculate BMI-------
   const BMI = weightValue / (heightInMeter ** 2).toFixed(2);
   console.log(BMI);
-  
+
+  //-----------remove all category classes
+  BMICategory.classList.remove(
+    "underweight", "normal", "overweight", "obesity"
+  );
+
+  // -------Assign Category and respective color according to BMI
   let category;
   if (BMI < 18.5) {
-    category = "Your are Underweight";
-    
-  }
-  else if (BMI < 25) {
-    category = "Your BMI is normal";
-    
-  }
-  else if (BMI < 30) {
-    category = "You are OverWeight";
-    
-  }
-  else {
-    category = "You are Obesity";
-    
+    category = "Underweight";
+    BMICategory.classList.add("underweight");
+  } else if (BMI < 25) {
+    category = "Normal Weight";
+    // BMICategory.style.color = "green";
+    BMICategory.classList.add("normal");
+  } else if (BMI < 30) {
+    category = "OverWeight";
+    BMICategory.classList.add("overweight");
+  } else {
+    category = "Obesity";
+    BMICategory.classList.add("obesity");
   }
   console.log(category);
-  
+
   BMIValue.textContent = BMI.toFixed(2);
   BMICategory.textContent = category;
 });
