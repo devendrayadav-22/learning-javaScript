@@ -1,0 +1,12 @@
+1. Normal Script
+<script src="script.js"></script>
+Isse DOM manipulation, event listeners, functions, loops etc. sab normally kaam karenge. Bas static import aur export use nahi kar paoge.
+
+2. Defer
+<script defer src="script.js"></script>   use in head tag
+defer browser ko batata hai ki JavaScript file ko background mein download karo, lekin execute tab karo jab poora HTML parse ho jaye.
+
+3. Module
+<script type="module" src="script.js"></script>
+type="module" browser ko batata hai ki JavaScript file ko normal script ki jagah ES Module ki tarah treat karna hai.
+Automatic defer, import/export, module scope aur strict mode support karta hai.
