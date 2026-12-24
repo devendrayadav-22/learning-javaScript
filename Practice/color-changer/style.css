@@ -1,0 +1,47 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #555D50; /* Ebony */
+    color: #fff;
+    text-align: center;
+    margin-top: 20vh;
+    height: 80vh;
+}
+h1{
+    font-size: 52px;
+}
+.color-box{
+    display: inline-block;
+    border: 7px solid #F8F8FF;
+    padding: 34px;
+    margin: 42px 8px;
+    border-radius: 8px;
+}
+.color-box:hover{
+    transform: scale(1.1);
+}
+p{
+    font-size: 35px;
+}
+.box1{
+    background-color: #3D2B1F;
+}
+.box2{
+    background-color: #000000;
+
+}
+.box3{
+    background-color: #3D0C02;
+
+}
+.box4{
+    background-color: #3B3C36;
+
+}
+.box5{   
+    background-color: #4B3621;
+
+}
