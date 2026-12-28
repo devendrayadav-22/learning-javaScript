@@ -53,3 +53,68 @@ body{
     flex-direction: column-reverse;
     margin-bottom: 1rem;
 }
+.content-heading{
+    margin: 19px 5px;
+    padding: 5px 68px;
+    text-align: center;
+    box-shadow: 2px 3px 3px rgb(146, 84, 84);
+}
+.content-heading:hover{
+    box-shadow: 3px 4px 8px rgb(187, 85, 85);
+    cursor: pointer;
+}
+.content{
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    word-spacing: 2px;
+}
+.biographies a{
+    font-size: 1.45rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.biographies a:hover{
+    color: rgb(255, 62, 62);
+}
+@media(max-width : 767px){
+    .main-container{
+        max-width: 95vw;
+    }
+    #heading{
+        font-size: 25px;
+    }
+      .top-container{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .name{
+    margin-top: 22px;
+  }
+}
+@media(max-width : 480px){
+  .main-container{
+    max-width: 98vw;
+  }
+    #heading {
+    font-size: 25px;
+  }
+  .top-container img{
+    width: 250px;
+  }
+    .name{
+    margin-top: 22px;
+    font-size: 12px;
+  }
+  .content-heading{
+    font-size: 19px;
+  }
+  .content{
+    line-height: 1.4;
+   word-spacing: 1.5px;
+   font-size: 1rem;
+  }
+  .biographies a{
+    font-size: 1.2em;
+  }
+}
